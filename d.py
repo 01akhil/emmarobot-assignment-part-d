@@ -513,7 +513,7 @@ def ask_skip_already_processed() -> bool:
     """True = skip rows saved on any of the last DEDUPE_LAST_N_SCREENS steps. False = no skip."""
     while True:
         ans = input(
-            f"\n{Fore.BLUE}Skip rows already saved on the last {DEDUPE_LAST_N_SCREENS} "
+            f"\n{Fore.BLUE}Skip rows already processed on the last scroll"
             f"screens (not the whole session)? (y/n): {Style.RESET_ALL}"
         ).strip().lower()
         if ans in ("y", "yes"):

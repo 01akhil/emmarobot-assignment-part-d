@@ -48,7 +48,7 @@ VERBOSE_LOGS = False
 
 # --- Gemini ---
 API_KEY = ""
-MODEL_NAME = "gemini-3.1-flash-lite-preview"
+MODEL_NAME = "gemini-3.1-flash-lite"
 MAX_REQUESTS_PER_MINUTE = 10 
 VLM_RETRY_MAX_ATTEMPTS = 5  
 VLM_RETRY_DELAY_SEC = 10
